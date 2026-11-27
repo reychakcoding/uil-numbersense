@@ -665,7 +665,7 @@ Return ONLY valid JSON: {"questions":[{"number":${startNum},"topicId":"${sampleI
       )}
 
             <footer className="no-print" style={{ textAlign: "center", marginTop: "32px", paddingBottom: "16px", fontSize: "0.85rem", color: "#64748b" }}>
-        Made by <strong style={{ color: "#0f172a" }}>Reyansh C</strong>
+        Made by <strong style={{ color: "#0f172a" }}>i hear voices</strong>
       </footer>
 
     </div>
